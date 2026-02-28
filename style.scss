@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f0eee6;
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+
+  section {
+    flex: 1;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    transition: all 0.8s ease;
+
+    &:hover {
+      background-position: top;
+      flex: 3;
+    }
+
+    &:nth-child(1) {
+      background-image: url(https://i.pinimg.com/736x/50/3a/f4/503af4d5faf3ac86b0ff06fabb61afe9.jpg);
+    }
+    &:nth-child(2) {
+      background-image: url(https://i.pinimg.com/736x/52/fd/27/52fd27ca1fb61fbb401d904e4a4db820.jpg);
+    }
+    &:nth-child(3) {
+      background-image: url(https://i.pinimg.com/736x/fc/0a/c7/fc0ac791892278b6089b0d6bc0bd1c2b.jpg);
+    }
+    &:nth-child(4) {
+      background-image: url(https://i.pinimg.com/1200x/a9/f7/4d/a9f74d8c8e8d0a68103f8550b774bb20.jpg);
+    }
+    &:nth-child(5) {
+      background-image: url(https://i.pinimg.com/736x/43/60/72/4360722b46f2d9a0331efad9e3d1f7e3.jpg);
+    }
+  }
+
+  /* ========================= */
+  /* 📱 Tablet (1024px and below) */
+  /* ========================= */
+  @media (max-width: 1024px) {
+    section {
+      flex: 1;
+
+      &:hover {
+        flex: 2;
+      }
+    }
+  }
+
+  /* ========================= */
+  /* 📱 Mobile (768px and below) */
+  /* ========================= */
+  @media (max-width: 768px) {
+    flex-direction: column;
+
+    section {
+      height: 250px;
+      flex: none;
+
+      &:hover {
+        flex: none; // disable grow effect
+      }
+    }
+  }
+
+  /* ========================= */
+  /* 📱 Small Mobile (480px and below) */
+  /* ========================= */
+  @media (max-width: 480px) {
+    section {
+      height: 200px;
+    }
+  }
+}
